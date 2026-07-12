@@ -2,7 +2,7 @@
 
 An AI-powered CSV Importer that intelligently extracts and standardizes CRM lead information from any valid CSV format.
 
-Unlike traditional CSV importers that require fixed column names and manual mapping, LeadMapper AI uses AI to understand different CSV structures and automatically convert them into a standardized CRM format.
+Unlike traditional CSV importers that require fixed column names and manual mapping, CSV-APP uses AI to understand different CSV structures and automatically convert them into a standardized CRM format.
 
 ---
 
@@ -29,7 +29,7 @@ Examples:
 | Email Address   | Email             | Email              |
 | Business Name   | Company           | Company            |
 
-LeadMapper AI automatically identifies these variations and converts them into a single CRM-compatible format.
+CSV-APP automatically identifies these variations and converts them into a single CRM-compatible format.
 
 ---
 
